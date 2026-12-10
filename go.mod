@@ -4,8 +4,8 @@ go 1.26.10
 
 require (
 	github.com/hashicorp/consul/api v1.35.1
-	github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.12.0
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.0
+	github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.0
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.1
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
 )
@@ -34,7 +34,7 @@ require (
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-ole/go-ole v1.3.0 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
-	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
+	github.com/golang-jwt/jwt/v5 v5.4.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/hashicorp/errwrap v1.1.0 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
