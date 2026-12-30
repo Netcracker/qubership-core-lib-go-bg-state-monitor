@@ -4,8 +4,8 @@ go 1.27.0
 
 require (
 	github.com/hashicorp/consul/api v1.35.1
-	github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.1
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
+	github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.2
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.3
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
 )
